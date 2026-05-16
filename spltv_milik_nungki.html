@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPLTV</title>
+
+<style>
+/* ---------- GENERAL ---------- */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #ffe5e5;
+  color: #000;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-padding-top: 90px;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  width: 97%;
+  padding: 12px 25px;
+  background: #b54e4e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+  border-radius: 10px;
+}
+
+.navbar, .navbar * {
+  font-family: "Poppins", Arial, sans-serif !important;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  width: 55px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.navbar .logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: white;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  background: #8f0000;
+}
+
+/* ---------- IMAGE ---------- */
+.image-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.image-container img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  max-width: 950px;
+  background: #fff;
+  margin: 50px auto;
+  padding: 120px 50px 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+}
+
+/* ---------- HEADINGS ---------- */
+h1 {
+  text-align: center;
+  color: #ff1a1a;
+  font-size: 3em;
+}
+
+h2 {
+  color: #e40a0a;
+  border-left: 6px solid #ff4d4d;
+  padding-left: 12px;
+  margin-top: 35px;
+  font-size: 1.4em;
+}
+
+/* ---------- LIST ---------- */
+ul {
+  background: #e21d1d;
+  padding: 20px 30px;
+  border-radius: 10px;
+  list-style: none;
+  color: #fff;
+}
+
+ul li::before {
+  content: "🌸 ";
+}
+
+/* ---------- BOX ---------- */
+.box {
+  background: #f82121;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ff4d4d;
+  color: #fff;
+  overflow-x: auto;
+}
+
+pre {
+  background: transparent;
+  color: #fff;
+}
+
+/* ---------- BUTTON ---------- */
+button {
+  background: #c40000;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #8f0000;
+  transform: scale(1.05);
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid #ffb3b3;
+  font-size: 0.9rem;
+  color: #b30000;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 600px) {
+  .container {
+    padding: 120px 20px 40px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-left">
+    <img src="ASSET/Logo.png" alt="Logo" class="brand-logo">
+    <span class="logo">Naterra</span>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#service">Service</a>
+    <a href="#contact">Contact</a>
+    <a href="#team">Team</a>
+  </nav>
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+<h1>SPLTV (Nungki Pratiwi)</h1>
+
+<div class="image-container">
+  <img src="ASSET/Img/Matematika milik Nungki.jpeg" alt="Gambar">
+</div>
+
+<h2 id="about">🔹 Misal</h2>
+<ul>
+  <li>X : Harga 1 ecoprint pada mug</li>
+  <li>Y : Harga 1 tas laptop dari kain perca</li>
+  <li>Z : Harga 1 lampu hias dari botol kaca</li>
+</ul>
+
+<h2>🔹 Model</h2>
+<ul>
+  <li>2X + Y + Z = Rp 130.000</li>
+  <li>3X + 2Y + Z = Rp 185.000</li>
+  <li>4X + 3Y + 2Z = Rp 290.000</li>
+</ul>
+
+<h2 id="service">Penyelesaian</h2>
+<div class="box">
+<pre>
+Eliminasi:
+-x - y = -55.000
+2x + y = 80.000
+
+x = 25.000
+y = 30.000
+z = 50.000
+
+HP {(25.000, 30.000, 50.000)}
+</pre>
+</div>
+
+<h2 id="contact">Kesimpulan</h2>
+<div class="box">
+<p>X = Rp 25.000</p>
+<p>Y = Rp 30.000</p>
+<p>Z = Rp 50.000</p>
+</div>
+
+<a href="matematika.html">
+  <button>← Kembali</button>
+</a>
+
+<footer>
+  &copy; 2025 | SPLTV | Nungki Pratiwi
+</footer>
+
+</div>
+</body>
+</html>

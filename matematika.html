@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laporan SPLTV - Kelompok 3</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #FFF3F3, #FFFFFF);
+      color: #5a0000;
+      line-height: 1.7;
+      scroll-behavior: smooth;
+      padding-top: 90px; /* ruang untuk navbar */
+    }
+
+    /* NAVBAR */
+    .navbar {
+      width: 100%;
+      padding: 12px 25px;
+      background: #b54e4e;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+    }
+    .nav-left { display: flex; align-items: center; gap: 10px; }
+    .brand-logo { width: 50px; height: 50px; object-fit: contain; border-radius: 6px; }
+    .navbar .logo { font-weight: 700; font-size: 1.4rem; color: white; }
+    .navbar nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .navbar nav a:hover { background: #8f0000; }
+
+    /* CONTAINER */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px;
+      background: rgba(255,255,255,0.97);
+      border-radius: 20px;
+      box-shadow: 0 15px 25px rgba(120, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    h1 { text-align: center; font-size: 2.5rem; margin-bottom: 15px; color: #b30000; }
+    .team-name { text-align: center; margin-bottom: 20px; }
+
+    h2 {
+      font-size: 1.5rem; 
+      margin-top: 30px; 
+      margin-bottom: 12px; 
+      color: #b30000; 
+      position: relative;
+      scroll-margin-top: 100px;
+    }
+    h2::before { content: "📌"; position: absolute; left: -30px; }
+
+    p { text-align: justify; margin-bottom: 15px; font-size: 1.05rem; }
+    ul { margin: 15px 0; padding-left: 25px; list-style: none; }
+    ul li::before { content: "📍"; margin-right: 8px; color: #b30000; }
+
+    /* BUTTON */
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #c40000;
+      color: white;
+      padding: 0.6rem 1.8rem;
+      border-radius: 30px;
+      font-weight: 600;
+      margin-top: 20px;
+      transition: 0.3s;
+      text-align: center;
+      cursor: pointer;
+    }
+    a.btn:hover { background: #7a0000; transform: scale(1.05); }
+
+    /* Ubah posisi tombol ke kiri */
+    .btn-wrapper {
+      display: flex;
+      justify-content: flex-start; /* tombol ke kiri */
+      margin-top: 20px;
+    }
+
+    /* CARDS */
+    .card-container { display: flex; gap: 20px; flex-wrap: wrap; justify-content: space-between; margin: 20px 0; }
+    .card {
+      width: 28%;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 8px 15px rgba(150, 0, 0, 0.15);
+      padding: 15px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(160,0,0,0.2); }
+    .card img { width: 100%; height: 130px; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+    .card h3 { margin: 8px 0; color: #b30000; font-size: 1.1rem; }
+    .card a.btn { width: 100%; margin-top: auto; padding:0.4rem 0; font-size:0.95rem; border-radius:20px; }
+
+    /* THANK YOU */
+    #thankyou { display: none; text-align:center; margin-top:20px; }
+    #thankyou:target { display: block; }
+    #thankyou .fade { opacity:0; animation: fadeIn 1s forwards; }
+    #surprise { animation-delay: 0.5s; }
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 15px 20px;
+      font-size: 0.9rem;
+      color: #5a0000;
+      background: #fff;
+      margin-top: 40px;
+      border-top: 1px solid #f0cfcf;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) { .card { width: 45%; } }
+    @media (max-width: 500px) { .card { width: 100%; } }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="ASSET/Logo.png" alt="Logo" class="brand-logo">
+      <div class="logo">Nateraa</div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a> 
+      <a href="#team">Team</a>
+
+      
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <h1> 📋 Sistem Persamaan Linier Tiga Variabel (SPLTV)</h1>
+    <div class="team-name">Kelompok 3 - Kelas X PPLG 3</div>
+
+    <!-- Pengertian -->
+    <h2>📌 Pengertian SPLTV</h2>
+    <p>
+      <strong>Sistem Persamaan Linear Tiga Variabel (SPLTV)</strong> adalah kumpulan tiga persamaan linear yang
+      masing-masing memiliki tiga variabel, biasanya ditulis sebagai x, y, dan z. Ketiga persamaan ini saling
+      berhubungan sehingga nilai ketiga variabel harus memenuhi semua persamaan sekaligus. Tujuan utama dari
+      SPLTV adalah mencari satu nilai x, y, dan z yang benar dan sesuai untuk ketiga persamaan tersebut. 
+      Sistem ini sering digunakan untuk menyelesaikan masalah yang melibatkan tiga kondisi atau tiga besaran
+      yang saling memengaruhi.
+    </p>
+
+    <!-- Proyek -->
+    <h2>📌 Proyek Kolaborasi Semester Ini</h2>
+    <p>
+      Siswa kelas X PPLG 3 mendapatkan tugas matematika berupa penyelesaian berbagai soal yang berkaitan 
+      dengan Sistem Persamaan Linear Tiga Variabel (SPLTV). Dalam tugas ini, siswa diminta untuk menganalisis 
+      tiga persamaan yang saling berkaitan, memahami hubungan antarvariabel, serta menentukan nilai yang tepat 
+      untuk setiap variabel agar seluruh persamaan terpenuhi. Tugas ini bertujuan untuk melatih kemampuan 
+      berpikir logis, memahami konsep persamaan linear secara mendalam, dan menerapkan SPLTV dalam contoh 
+      permasalahan nyata.
+    </p>
+
+    <!-- Tugas -->
+    <h2>📌 Tugas Kelompok Kami</h2>
+    <p> 
+      Kelompok 3 membuat sebuah paket bundling harga dan memanfaatkan konsep Sistem Persamaan Linear Tiga Variabel
+      (SPLTV) untuk menentukan harga masing-masing produk di dalamnya. Melalui SPLTV, kelompok dapat menyusun 
+      tiga persamaan yang mewakili kombinasi produk dan total harganya, kemudian mencari nilai yang tepat untuk 
+      setiap variabel harga. Dengan cara ini, penentuan harga menjadi lebih terstruktur, logis, dan sesuai dengan 
+      data yang tersedia, sehingga bundling yang dibuat dapat dihitung secara akurat.
+    </p>
+
+    <strong>Harga-Harga Produk Daur Ulang:</strong>
+    <ul>
+      <li>Ecoprint pada mug: Rp25.000</li>
+      <li>Meja komputer dari ecobrick: Rp125.000</li>
+      <li>Tempat flashdisk dari botol: Rp25.000</li>
+      <li>Lampu hias dari sendok plastik: Rp40.000</li>
+      <li>Bonsai kawat: Rp45.000</li>
+      <li>Tas laptop dari kain perca: Rp30.000</li>
+      <li>Lampu hias dari botol bekas: Rp25.000</li>
+      <li>Jam dari kertas: Rp25.000</li>
+      <li>Lampu dari cup kopi: Rp25.000</li>
+      <li>Rak dari kaleng bekas: Rp40.000</li>
+      <li>Lampu hias dari botol kaca: Rp50.000</li>
+    </ul>
+
+    <!-- Hasil -->
+    <h2>📌 Hasil SPLTV</h2>
+    <div class="card-container">
+
+      <div class="card">
+        <img src="ASSET/Adi Matematika.png" alt="SPLTV Milik Adi" />
+        <h3>Muhammad Adi P.</h3>
+        <a href="spltv_milik_adi.html" class="btn">Tekan</a>
+      </div>
+
+      <div class="card">
+        <img src="ASSET/Ninda Matematika.png" alt="SPLTV Milik Ninda" />
+        <h3>Ninda Putri L.</h3>
+        <a href="spltv_milik_ninda.html" class="btn">Tekan</a>
+      </div>
+
+      <div class="card">
+        <img src="ASSET/Nungki Matematika.png" alt="SPLTV Milik Nungki" />
+        <h3>Nungki Pratiwi</h3>
+        <a href="spltv_milik_nungki.html" class="btn">Tekan</a>
+      </div>
+
+    </div>
+
+    <div class="btn-wrapper">
+      <a href="#thankyou" class="btn">✔️ Selesai Membaca</a>
+    </div>
+
+    <div id="thankyou">
+      <div id="surprise" class="fade">🎉 Terima kasih sudah membaca! 🎉</div>
+    </div>
+
+    <footer>
+      &copy; 2025 | Sistem Persamaan Linier Tiga Variabel | Kelompok 3 (X PPLG 3)
+    </footer>
+
+  </div>
+
+</body>
+</html>

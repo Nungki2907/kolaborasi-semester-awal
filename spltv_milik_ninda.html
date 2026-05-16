@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPLTV Ninda</title>
+
+<style>
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #ffe5e5;
+  margin: 0;
+  line-height: 1.8;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 97%;
+  padding: 12px 25px;
+  background: #b54e4e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 10px;
+  z-index: 9999;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 600;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 950px;
+  background: #fff;
+  margin: 50px auto;
+  padding: 120px 50px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.image-container {
+  text-align: center;
+}
+
+.image-container img {
+  width: 200px;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  color: #ff1a1a;
+}
+
+/* LIST */
+ul {
+  background: #e21d1d;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  list-style: none;
+}
+
+ul li::before {
+  content: "🌸 ";
+}
+
+/* BOX */
+.box {
+  background: #f82121;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+button {
+  background: #c40000;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #8f0000;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #b30000;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div>
+    <img src="ASSET/Logo.png" width="40">
+    <b>Naterra</b>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#service">Service</a>
+    <a href="#contact">Contact</a>
+    <a href="#team">Team</a>
+  </nav>
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+<h1>SPLTV (Ninda Putri L.)</h1>
+
+<div class="image-container">
+  <img src="ASSET/Img/Matematika milik Ninda.jpeg">
+</div>
+
+<h2>🔹 Misal</h2>
+<ul>
+  <li>X : Harga 1 tas laptop dari kain perca</li>
+  <li>Y : Harga 1 lampu hias dari botol kaca</li>
+  <li>Z : Harga 1 jam dari kertas</li>
+</ul>
+
+<h2>🔹 Model</h2>
+<ul>
+  <li>X + Y + Z = 120.000</li>
+  <li>3X + Y + Z = 180.000</li>
+  <li>2X + 2Y + Z = 200.000</li>
+</ul>
+
+<h2>🔹 Penyelesaian</h2>
+
+<div class="box">
+<pre>
+x = 30.000
+y = 50.000
+z = 40.000
+</pre>
+</div>
+
+<h2>Kesimpulan</h2>
+<div class="box">
+<p>X = 30.000</p>
+<p>Y = 50.000</p>
+<p>Z = 40.000</p>
+</div>
+
+<a href="matematika.html">
+  <button>← Kembali ke Halaman Sebelumnya</button>
+</a>
+
+<footer>
+  &copy; 2025 | SPLTV | Ninda Putri Liviani
+</footer>
+
+</div>
+
+</body>
+</html>

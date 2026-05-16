@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembuatan Tempat Spidol dan Flashdisk Berbentuk Bunga</title>
+
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #FFF3F3, #FFFFFF);
+      color: #000;
+      line-height: 1.7;
+      padding: 30px 15px;
+      padding-top: 90px;
+    }
+
+    /* ---------- NAVBAR ---------- */
+    .navbar {
+      width: 100%;
+      padding: 12px 25px;
+      background: #b54e4e;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+    }
+
+    .navbar img {
+      width: 55px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .navbar img:hover {
+      transform: scale(1.1);
+    }
+
+    .brand {
+      font-size: 1.3em;
+      font-weight: 700;
+      margin-left: 10px;
+    }
+
+    .nav-right {
+      display: flex;
+      gap: 18px;
+    }
+
+    .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .nav-right a:hover {
+      background: #8f0000;
+    }
+
+    /* ---------- CONTAINER ---------- */
+    .container {
+      max-width: 950px;
+      background: #fff;
+      margin: 50px auto;
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .image-container {
+      text-align: center;
+    }
+
+    .image-container img {
+      width: 280px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff6f91;
+    }
+
+    h2 {
+      color: #ff748c;
+      border-left: 6px solid #f8a2b4;
+      padding-left: 12px;
+      margin-top: 35px;
+    }
+
+    ul {
+      background: #fde6ec;
+      padding: 20px 30px;
+      border-radius: 10px;
+      list-style: none;
+    }
+
+    ul li::before {
+      content: "🌸 ";
+    }
+
+    ol {
+      background: #fff1f6;
+      padding: 20px 30px;
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table th, table td {
+      border: 1px solid #ffcece;
+      padding: 10px;
+    }
+
+    table th {
+      background: #ff9bad;
+      color: white;
+    }
+
+    .highlight {
+      background: #fde6ec;
+      padding: 15px;
+      border-left: 5px solid #ff9bad;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div style="display:flex; align-items:center;">
+    <img src="ASSET/Logo.png" alt="Logo">
+    <div class="brand">Naterra</div>
+  </div>
+
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#service">Service</a>
+    <a href="#contact">Contact</a>
+    <a href="#team">Team</a>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <h1>🌸 Pembuatan Tempat Spidol & Flashdisk 🌸</h1>
+
+  <div class="image-container">
+    <img src="ASSET/Img/Tempat flashdisk.png" alt="Tempat Flashdisk">
+  </div>
+
+  <h2 id="about">🔹 Latar Belakang</h2>
+  <p>Botol plastik bekas dapat dimanfaatkan kembali menjadi barang berguna seperti tempat spidol dan flashdisk.</p>
+
+  <h2>🔹 Tujuan</h2>
+  <ul>
+    <li>Mengurangi limbah plastik</li>
+    <li>Meningkatkan kreativitas</li>
+    <li>Menciptakan produk bernilai jual</li>
+  </ul>
+
+  <h2 id="service">🔹 Cara Membuat</h2>
+  <ol>
+    <li>Potong botol plastik</li>
+    <li>Bungkus dengan kain</li>
+    <li>Buat batang bunga</li>
+    <li>Pasang daun</li>
+    <li>Rakit dan finishing</li>
+  </ol>
+
+  <h2 id="contact">🔹 Biaya & Laba</h2>
+
+  <table>
+    <tr>
+      <th>Bahan</th>
+      <th>Harga</th>
+    </tr>
+    <tr>
+      <td>Benang & kain</td>
+      <td>Rp 4.000</td>
+    </tr>
+    <tr>
+      <td>Lem & kawat</td>
+      <td>Rp 3.000</td>
+    </tr>
+    <tr>
+      <td>Finishing</td>
+      <td>Rp 4.000</td>
+    </tr>
+    <tr>
+      <th>Total</th>
+      <th>Rp 13.000</th>
+    </tr>
+    <tr>
+      <th>Harga Jual</th>
+      <th>Rp 25.000</th>
+    </tr>
+    <tr>
+      <th>Laba</th>
+      <th>Rp 12.000</th>
+    </tr>
+  </table>
+
+  <footer>
+    &copy; 2025 | Proyek Kreatif 🌸
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPLTV</title>
+
+<style>
+
+/* ---------- GENERAL ---------- */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #ffe5e5;
+  color: #000;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+  scroll-behavior: smooth;
+}
+
+html { scroll-padding-top: 90px; }
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  width: 97%;
+  padding: 12px 25px;
+  background: #b54e4e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+  border-radius: 10px;
+}
+
+.navbar, .navbar * {
+  font-family: "Poppins", Arial, sans-serif !important;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  width: 55px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: white;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  background: #8f0000;
+}
+
+/* ---------- IMAGE ---------- */
+.image-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.image-container img {
+  width: 200px;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  max-width: 950px;
+  background: #fff;
+  margin: 50px auto;
+  padding: 120px 50px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+}
+
+/* ---------- HEADINGS ---------- */
+h1 {
+  text-align: center;
+  color: #ff1a1a;
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #e40a0a;
+  border-left: 6px solid #ff4d4d;
+  padding-left: 12px;
+  margin-top: 35px;
+  font-size: 1.4em;
+}
+
+/* ---------- LIST ---------- */
+ul {
+  background: #e21d1d;
+  padding: 20px 30px;
+  border-radius: 10px;
+  list-style: none;
+  margin: 10px 0 25px;
+  color: #fff;
+}
+
+ul li::before {
+  content: "🌸 ";
+}
+
+/* ---------- BOX ---------- */
+.box {
+  background: #f82121;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+/* ---------- BUTTON ---------- */
+button {
+  background: #c40000;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #8f0000;
+  transform: scale(1.05);
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid #ffb3b3;
+  font-size: 0.9rem;
+  color: #b30000;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="nav-left">
+    <img src="ASSET/Logo.png" class="brand-logo">
+    <span class="logo">Naterra</span>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#service">Service</a>
+    <a href="#contact">Contact</a>
+    <a href="#team">Team</a>
+  </nav>
+</header>
+
+<div class="container">
+
+<h1>SPLTV (Muhammad Adi P.)</h1>
+
+<div class="image-container">
+  <img src="ASSET/Img/Matematika milik Adi.jpeg">
+</div>
+
+<h2 id="about">🔹 Misal</h2>
+<ul>
+  <li>X : Harga 1 Lampu Hias dari Sendok (Rp)</li>
+  <li>Y : Harga 1 Ecoprint Mug (Rp)</li>
+  <li>Z : Harga 1 Bonsai Kawat (Rp)</li>
+</ul>
+
+<h2>🔹 Model</h2>
+<ul>
+  <li>X + Y + Z = 125.000</li>
+  <li>2X + 2Y + Z = 190.000</li>
+  <li>2X + 3Y + 2Z = 275.000</li>
+</ul>
+
+<h2 id="service">🔹 Penyelesaian</h2>
+<div class="box">
+<pre>
+1. Eliminasi Z:
+   X + Y = 65.000
+
+2. Y = 25.000
+
+3. X = 40.000
+
+4. Z = 60.000
+
+HP {(40.000, 25.000, 60.000)}
+</pre>
+</div>
+
+<h2>Kesimpulan</h2>
+<div class="box">
+<p>X = 40.000</p>
+<p>Y = 25.000</p>
+<p>Z = 60.000</p>
+</div>
+
+<a href="matematika.html">
+  <button>← Kembali ke Halaman Sebelumnya</button>
+</a>
+
+<footer>
+  &copy; 2025 | SPLTV | Muhammad Adi Pratama
+</footer>
+
+</div>
+
+</body>
+</html>

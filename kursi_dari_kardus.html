@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembuatan Kursi dari Kardus Bekas</title>
+  <style>
+     body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #FFF3F3, #FFFFFF);
+      color: #000000;
+      line-height: 1.7;
+      padding: 30px 15px;
+      padding-top: 90px !important;
+    }
+
+    .navbar {
+      width: 98%;
+      padding: 15px 25px;
+      background: #b54e4e;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+    }
+
+    .navbar .brand {
+      display: flex;
+      align-items: center;
+      font-size: 1.3em;
+      font-weight: 700;
+    }
+
+    .navbar .brand img {
+      width: 55px;
+      height: 50px;
+      margin-right: 10px;
+    }
+
+    .nav-right {
+      display: flex;
+      gap: 18px;
+    }
+
+    .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .nav-right a:hover {
+      background: #8f0000;
+    }
+
+    #home, #about, #service, #price {
+      scroll-margin-top: 90px;
+    }
+
+    .container {
+      max-width: 950px;
+      background: #ffffff;
+      margin: 50px auto;
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .image-container {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .image-container img {
+      width: 300px;
+      max-width: 300px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .title-decor {
+      text-align: center;
+      font-size: 1.1em;
+      color: #ff8a9c; 
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff6f91; 
+      font-size: 2.3em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #ff748c;
+      border-left: 6px solid #f8a2b4;
+      padding-left: 12px;
+      margin-top: 35px;
+      font-size: 1.4em;
+    }
+
+    p {
+      text-align: justify;
+      font-size: 1.05em;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      background: #fde6ec;
+      padding: 20px 30px;
+      border-radius: 10px;
+      list-style: none;
+      margin: 10px 0 25px;
+    }
+
+    ul li::before {
+      content: "🌸 ";
+      margin-right: 6px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    ol {
+      background: #fff1f6;
+      padding: 20px 30px;
+      border-radius: 10px;
+      margin: 10px 0 25px;
+    }
+
+    ol li {
+      margin: 10px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    table th, table td {
+      border: 1px solid #ffcece;
+      padding: 10px;
+      text-align: left;
+    }
+
+    table th {
+      background: #ff9bad;
+      color: #ffeef2;
+      text-align: center;
+    }
+
+    table tr:nth-child(even) {
+      background: #fde6ec;
+    }
+
+    .highlight {
+      background: #fde6ec;
+      padding: 15px;
+      border-left: 5px solid #ff9bad;
+      border-radius: 8px;
+      margin-bottom: 25px;
+    }
+
+    strong {
+      color: #640000;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #777;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 20px;
+      }
+      .nav-right a {
+        margin: 5px;
+      }
+      .container {
+        margin: 20px auto;
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <img src="ASSET/logo.png" alt="Logo">
+      Naterra
+    </div>
+    <nav class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a> 
+      <a href="#team">Team</a>
+    </nav>
+  </nav>
+
+  <div class="container">
+    <h1> Pembuatan Kursi dari Kardus Bekas </h1>
+
+    <div class="image-container" id="home">
+      <img src="ASSET/Kursi.jpeg" alt="Kursi Kardus">
+    </div>
+
+    <div class="title-decor">Proyek Kreatif Daur Ulang Ramah Lingkungan</div>
+
+    <h2>🔹 Latar Belakang</h2>
+    <p>Di era modern, limbah rumah tangga semakin meningkat, salah satunya kardus bekas. Banyak orang langsung membuang kardus, padahal kardus memiliki kekuatan dan fleksibilitas yang bisa dimanfaatkan. Dengan sedikit kreativitas, kardus dapat diubah menjadi produk fungsional, misalnya kursi.</p>
+    <p>Pemanfaatan kardus bekas menjadi kursi tidak hanya membantu mengurangi sampah, tetapi juga menghasilkan produk yang ramah lingkungan, murah, dan bermanfaat. Selain itu, kegiatan ini bisa menjadi sarana edukasi bagi masyarakat untuk menerapkan prinsip <strong>3R (Reduce, Reuse, Recycle)</strong>.</p>
+    <p>Kegiatan ini juga mendorong kreativitas serta kesadaran masyarakat untuk memanfaatkan barang bekas menjadi produk yang berguna.</p>
+
+    <h2>🔹 Tujuan</h2>
+    <ul>
+      <li>Mengurangi limbah kardus.</li>
+      <li>Meningkatkan kreativitas dan inovasi.</li> 
+      <li>Membuka peluang usaha dari barang bekas.</li> 
+      <li>Membuat produk ramah lingkungan yang bermanfaat.</li>
+    </ul>
+
+    <h2>🔹 Bahan dan Alat</h2>
+    <div class="highlight">
+      <strong>Bahan:</strong>
+      <ul>
+        <li>Kardus bekas tebal</li> 
+        <li>Lakban / lem perekat kuat</li>
+        <li>Cat / pelapis atau kertas hias (opsional)</li>
+      </ul>
+
+      <strong>Alat:</strong>
+      <ul>
+        <li>Pensil & penggaris</li> 
+        <li>Gunting/cutter</li> 
+        <li>Palu kecil / papan alas (opsional)</li>
+      </ul>
+    </div>
+
+    <h2>🔹 Cara Membuat</h2>
+    <ol>
+      <li><strong>Membuat Desain</strong> Buat pola kursi sesuai ukuran dan model yang diinginkan.</li>
+      <li><strong>Memotong Kardus</strong> Potong kardus sesuai pola. Untuk bagian penting seperti dudukan, kaki, dan sandaran, siapkan lapisan lebih tebal agar kuat.</li>
+      <li><strong>Menyusun Lapisan</strong> Susun beberapa lembar kardus dan rekatkan menggunakan lakban atau lem agar kuat.</li>
+      <li><strong>Merakit Kursi</strong> Satukan bagian dudukan, kaki, dan sandaran menjadi satu bentuk kursi.</li>
+      <li><strong>Memperkuat Struktur</strong> Uji kekuatan kursi dengan beban ringan. Tambahkan lapisan kardus jika masih kurang kokoh.</li>
+      <li><strong>Finishing</strong> Hias dengan cat atau pelapis agar tampak lebih menarik dan tahan lama.</li>
+    </ol>
+
+    <h2 id="blog">🔹 Harga Pembuatan, Penjualan, dan Laba</h2>
+    <table>
+      <tr>
+        <th>No</th>
+        <th>Bahan / Keterangan</th>
+        <th>Estimasi Biaya</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Kardus bekas</td>
+        <td>Rp 0</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Alat tulis & perlengkapan</td>
+        <td>Rp 7.000</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Gunting/Cutter</td>
+        <td>Rp 6.000</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Lakban/Lem perekat</td>
+        <td>Rp 12.000</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Cat/Pelapis (opsional)</td>
+        <td>Rp 40.000</td>
+      </tr>
+      <tr>
+        <th colspan="2">Total Biaya Pembuatan</th>
+        <th>Rp 65.000</th>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Harga Penjualan</td>
+        <td>Rp 85.000</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Laba</td>
+        <td><strong>Rp 20.000</strong></td>
+      </tr>
+    </table>
+
+    <footer>
+      &copy; 2025 | Proyek Kreatif Daur Ulang 🌸 Ramah Lingkungan 🌿
+    </footer>
+  </div>
+</body>
+</html>

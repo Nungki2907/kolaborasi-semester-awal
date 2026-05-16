@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pencemaran Lingkungan</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #FFF3F3, #FFFFFF);
+      color: #000000;
+      line-height: 1.7;
+      padding: 30px 15px;
+      padding-top: 90px !important;
+    }
+    /* NAVBAR */
+   .navbar {
+      width: 100%;
+      padding: 12px 25px;
+      background: #b54e4e;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 55px !important;
+      height: auto !important;
+      border-radius: 6px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo { 
+      font-size: 1.4rem; 
+      font-weight: 700; 
+      color: white;
+    }
+
+    .nav-right { display: flex; gap: 18px; }
+    .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .nav-right a:hover { background: #8f0000; }
+
+    @media (max-width: 600px) {
+      .nav-right { gap: 10px; }
+      .navbar { padding: 10px 15px; }
+    }
+
+    .container {
+      max-width: 1000px;
+      background: #FFFFFF;
+      margin: 50px auto;
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.4em;
+      color: #ff3939;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #ff5e5e;
+      border-left: 5px solid #ff5e5e;
+      padding-left: 12px;
+      margin-top: 35px;
+      font-size: 1.4em;
+    }
+
+    p {
+      text-align: justify;
+      font-size: 1.05em;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      background: #fff1f1;
+      padding: 20px 30px;
+      border-radius: 10px;
+      list-style: none;
+      margin: 10px 0 25px;
+    }
+
+    ul li::before { content: "🌱 "; margin-right: 6px; }
+    li { margin: 8px 0; }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #777;
+      font-size: 0.9em;
+    }
+
+    .tab-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .tab-buttons button {
+      background: #fde3e3;
+      border: none;
+      color: #ee1616;
+      padding: 12px 25px;
+      margin: 5px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .tab-buttons button:hover { background: #ffcfcf; }
+
+    .tab-buttons button.active {
+      background: #fd2828;
+      color: white;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    .tab-content { display: none; animation: fadeIn 0.5s ease; }
+    .tab-content.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .tanah h2, .air h2, .udara h2 { color: #fa1111; border-left-color: #ff1c1c; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="ASSET/Logo.png" alt="Logo" class="brand-logo">
+      <span class="logo">Naterra</span>
+    </div>
+
+    <!-- NAVBAR UPDATED -->
+    <nav class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a> 
+      <a href="#team">Team</a>     
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>🌏 Pencemaran Lingkungan</h1>
+
+    <!-- ABOUT -->
+    <div id="about">
+      <p>
+        <strong>Pencemaran lingkungan</strong> adalah masuknya makhluk hidup, zat, energi, atau komponen lain ke dalam lingkungan sehingga kualitas lingkungan menurun dan tidak dapat berfungsi sebagaimana mestinya.
+      </p>
+      <p>
+        Jenis pencemaran lingkungan meliputi: <em>Pencemaran Udara</em>, <em>Pencemaran Air</em>, dan <em>Pencemaran Tanah</em>.  
+        Klik salah satu tombol di bawah untuk mempelajarinya ⬇️
+      </p>
+    </div>
+
+    <!-- TAB BUTTONS -->
+    <div class="tab-buttons">
+      <button class="tab-link active" onclick="openTab('udara', this)">💨 Pencemaran Udara</button>
+      <button class="tab-link" onclick="openTab('air', this)">💧 Pencemaran Air</button>
+      <button class="tab-link" onclick="openTab('tanah', this)">🌱 Pencemaran Tanah</button>
+    </div>
+
+    <!-- SERVICE -->
+    <div id="service">
+      <!-- Udara -->
+      <div id="udara" class="tab-content udara active">
+        <h2>📘 Pengertian</h2>
+        <p>Pencemaran udara adalah masuknya zat, energi, atau komponen berbahaya ke atmosfer yang menyebabkan kualitas udara menurun sehingga membahayakan kesehatan manusia, makhluk hidup lain, serta merusak lingkungan.</p>
+        <h2>🌬️ Bentuk & Contoh</h2>
+        <ul>
+          <li>CO (Karbon Monoksida) – dari asap kendaraan; sangat beracun.</li>
+          <li>CO₂ (Karbon Dioksida) – dari pembakaran bensin dan batu bara; penyebab utama pemanasan global.</li>
+          <li>SO₂ – dari PLTU batu bara; menimbulkan hujan asam.</li>
+          <li>NOx – dari kendaraan dan pabrik; memicu kabut asap.</li>
+          <li>CH₄ – dari peternakan dan TPA; gas rumah kaca kuat.</li>
+        </ul>
+        <h2>💥 Dampak</h2>
+        <ul>
+          <li>Kesehatan: ISPA, asma, kanker paru, iritasi mata, pusing.</li>
+          <li>Lingkungan: hujan asam merusak tanah dan bangunan.</li>
+          <li>Global: pemanasan global, penipisan ozon, perubahan iklim.</li>
+        </ul>
+        <h2>🌿 Upaya</h2>
+        <ul>
+          <li>Menanam pohon (reboisasi dan penghijauan kota).</li>
+          <li>Gunakan transportasi ramah lingkungan.</li>
+          <li>Atur emisi industri dengan filter & scrubber.</li>
+          <li>Edukasi masyarakat untuk tidak membakar sampah.</li>
+          <li>Reduce, Reuse, Recycle dalam aktivitas sehari-hari.</li>
+        </ul>
+      </div>
+
+      <!-- Air -->
+      <div id="air" class="tab-content air">
+        <h2>📘 Pengertian</h2>
+        <p>Pencemaran air adalah masuknya zat, energi, organisme, atau limbah ke badan air (sungai, danau, laut, air tanah) sehingga kualitas air turun, tidak layak digunakan, dan membahayakan kehidupan.</p>
+        <h2>🚰 Bentuk & Contoh</h2>
+        <ul>
+          <li>Limbah rumah tangga – sabun, detergen, minyak goreng, sampah organik.</li>
+          <li>Limbah industri – logam berat (merkuri, timbal, arsenik).</li>
+          <li>Limbah pertanian – pupuk dan pestisida menyebabkan eutrofikasi.</li>
+          <li>Tumpahan minyak – menutupi permukaan laut, membunuh ikan.</li>
+          <li>Peternakan – kotoran hewan mencemari sungai.</li>
+          <li>Kebocoran septic tank – mencemari air tanah.</li>
+        </ul>
+        <h2>💥 Dampak</h2>
+        <ul>
+          <li>Kesehatan: diare, kolera, hepatitis A, keracunan.</li>
+          <li>Ekosistem: ikan mati, terumbu karang rusak.</li>
+          <li>Sosial-ekonomi: air bersih berkurang, irigasi terganggu.</li>
+        </ul>
+        <h2>🌿 Upaya</h2>
+        <ul>
+          <li>Mengolah limbah sebelum dibuang (IPAL).</li>
+          <li>Stop buang sampah ke sungai.</li>
+          <li>Gunakan pupuk/pestisida organik.</li>
+          <li>Reboisasi sekitar aliran sungai.</li>
+          <li>Reduce, Reuse, Recycle limbah cair rumah tangga.</li>
+        </ul>
+      </div>
+
+      <!-- Tanah -->
+      <div id="tanah" class="tab-content tanah">
+        <h2>📘 Pengertian</h2>
+        <p>Pencemaran tanah adalah masuknya zat kimia, sampah, atau limbah berbahaya ke dalam tanah sehingga merusak kualitas tanah, mengganggu organisme, serta mencemari air tanah.</p>
+        <h2>🪴 Bentuk & Contoh</h2>
+        <ul>
+          <li>Limbah industri – pembuangan zat beracun ke tanah.</li>
+          <li>Sampah anorganik – plastik, logam, kaca yang sulit terurai.</li>
+          <li>Pestisida & pupuk kimia – membunuh mikroorganisme tanah.</li>
+          <li>Pertambangan – merusak lapisan tanah.</li>
+          <li>Pembangunan tanpa AMDAL – menyebabkan erosi.</li>
+        </ul>
+        <h2>💥 Dampak</h2>
+        <ul>
+          <li>Tanah kehilangan kesuburan, tanaman sulit tumbuh.</li>
+          <li>Penyakit menyebar melalui tanah tercemar.</li>
+          <li>Air tanah ikut terkontaminasi.</li>
+          <li>Ekosistem darat rusak.</li>
+          <li>Hasil pertanian menurun.</li>
+        </ul>
+        <h2>🌿 Upaya</h2>
+        <ul>
+          <li>Terapkan prinsip 3R (Reduce, Reuse, Recycle).</li>
+          <li>Kurangi plastik sekali pakai, gunakan tas kain.</li>
+          <li>Gunakan kembali botol atau kardus bekas untuk pot tanaman.</li>
+          <li>Olah sampah organik jadi pupuk kompos.</li>
+          <li>Gunakan pupuk organik dan kelola limbah industri dengan benar.</li>
+          <li>Reklamasi lahan pasca tambang dan edukasi masyarakat.</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2025 | Edukasi Lingkungan - Pencemaran Lingkungan 🌏
+    </footer>
+  </div>
+
+  <script>
+    function openTab(tabId, element) {
+      const tabs = document.querySelectorAll(".tab-content");
+      tabs.forEach(tab => tab.classList.remove("active"));
+
+      const buttons = document.querySelectorAll(".tab-link");
+      buttons.forEach(btn => btn.classList.remove("active"));
+
+      document.getElementById(tabId).classList.add("active");
+      element.classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
